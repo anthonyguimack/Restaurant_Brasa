@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Flame, LayoutDashboard, ImageIcon, UtensilsCrossed, LogOut, Menu, X } from "lucide-react";
+import { Flame, LayoutDashboard, Image as ImageIcon, UtensilsCrossed, LogOut, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
