@@ -1,0 +1,180 @@
+{
+  "design_system": {
+    "brand_identity": {
+      "name": "El Pollo Dorado",
+      "tone": "Warm, Appetizing, Family-Friendly, Fast, Traditional",
+      "keywords": ["Crispy", "Juicy", "Golden", "Family", "Peruvian"],
+      "theme_mode": "light",
+      "theme_rationale": "Food looks best on warm, light backgrounds. Dark mode reduces appetite appeal for this specific cuisine."
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Rubik, sans-serif",
+        "body": "Inter, sans-serif",
+        "accent": "Fraunces, serif"
+      },
+      "rationale": "Rubik is rounded and friendly, mimicking the curves of food. Fraunces adds a touch of traditional warmth for special headers."
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#FFFAF0",
+          "paper": "#FFFFFF",
+          "muted": "#FDF5E6"
+        },
+        "primary": {
+          "default": "#E63946",
+          "hover": "#D62828",
+          "foreground": "#FFFFFF"
+        },
+        "secondary": {
+          "default": "#FFB703",
+          "hover": "#FB8500",
+          "foreground": "#000000"
+        },
+        "accent": {
+          "default": "#78350F",
+          "foreground": "#FFFFFF"
+        },
+        "text": {
+          "primary": "#1F2937",
+          "secondary": "#4B5563",
+          "muted": "#9CA3AF"
+        }
+      },
+      "gradients": {
+        "hero_overlay": "linear-gradient(to right, rgba(255,250,240,0.9) 0%, rgba(255,250,240,0.4) 100%)",
+        "warm_glow": "radial-gradient(circle at center, #FFB703 0%, transparent 70%)"
+      }
+    },
+    "spacing": {
+      "container_padding": "px-4 md:px-8 lg:px-12",
+      "section_spacing": "py-16 md:py-24",
+      "element_spacing": "gap-4 md:gap-8"
+    },
+    "ui_elements": {
+      "radius": "rounded-2xl",
+      "shadows": {
+        "card": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+        "floating": "shadow-[0_20px_50px_rgba(230,57,70,0.3)]"
+      },
+      "buttons": {
+        "primary": "bg-[#E63946] text-white hover:bg-[#D62828] rounded-full px-8 py-6 text-lg font-bold shadow-lg transition-transform hover:scale-105 active:scale-95",
+        "secondary": "bg-[#FFB703] text-gray-900 hover:bg-[#FB8500] rounded-full px-8 py-6 text-lg font-bold shadow-md"
+      }
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "hero": {
+        "type": "split_visual",
+        "structure": "Left: Big Typography + CTA. Right: Hero Image (Rotisserie Chicken) with floating elements (fries, salad).",
+        "background": "Warm off-white with subtle pattern or grain."
+      },
+      "menu_section": {
+        "type": "masonry_grid",
+        "structure": "Categories as Tabs (Pollos, Combos, Piqueos, Bebidas). Grid of cards below.",
+        "card_style": "Cardless or Minimal Card. Image top (full width, rounded), Content below. prominent 'Add' button."
+      },
+      "whatsapp_float": {
+        "position": "fixed bottom-6 right-6",
+        "style": "bg-[#25D366] text-white rounded-full p-4 shadow-2xl z-50 hover:scale-110 transition-transform animate-bounce-slow"
+      }
+    },
+    "admin_panel": {
+      "layout": "sidebar_layout",
+      "style": "Clean, utilitarian but using brand font. White background.",
+      "components": "Data tables for menu items. Forms for editing. Drag-and-drop for hero images."
+    }
+  },
+  "components_to_use": {
+    "shadcn": [
+      "Button",
+      "Card",
+      "Dialog",
+      "Form",
+      "Input",
+      "Label",
+      "Select",
+      "Tabs",
+      "Table",
+      "Sheet",
+      "Sonner",
+      "Badge",
+      "Separator"
+    ],
+    "custom": [
+      "ProductCard",
+      "HeroSection",
+      "CategoryTabs",
+      "CartDrawer",
+      "AdminSidebar",
+      "WhatsAppButton"
+    ],
+    "icons": "Lucide-React (Utensils, Flame, ShoppingBag, Phone, Menu, X, ChevronRight, Plus, Minus, Trash, Edit, Image)"
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_main",
+        "url": "https://images.pexels.com/photos/13458086/pexels-photo-13458086.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Juicy roasted chicken, main hero image",
+        "usage": "Hero section right side"
+      },
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1759568558640-3c9239a6153e?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Rotating chickens on fire",
+        "usage": "Subtle background or About section"
+      },
+      {
+        "category": "fries",
+        "url": "https://images.pexels.com/photos/8272619/pexels-photo-8272619.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Crispy french fries",
+        "usage": "Menu item or decorative element"
+      },
+      {
+        "category": "salad",
+        "url": "https://images.pexels.com/photos/35241090/pexels-photo-35241090.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Fresh salad bowl",
+        "usage": "Menu item: Ensalada"
+      },
+      {
+        "category": "drink",
+        "url": "https://images.unsplash.com/photo-1746635756978-b11948ebf757?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Yellow soda glass",
+        "usage": "Menu item: Inca Kola / Bebidas"
+      },
+      {
+        "category": "family",
+        "url": "https://images.unsplash.com/photo-1714038918910-daa51af9fccd?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "description": "Family eating dinner",
+        "usage": "Social proof or About section"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react' and 'framer-motion' if not present.",
+    "2. THEME: Configure tailwind.config.js with the provided color palette. Extend the theme, do not overwrite default completely.",
+    "3. FONTS: Import 'Rubik' and 'Fraunces' from Google Fonts in index.css.",
+    "4. FRONTEND: Build the Landing Page first. Focus on the 'Hero' and 'Menu' sections.",
+    "5. INTERACTION: The 'Pedir Ahora' button must open a WhatsApp link with a pre-filled message (e.g., https://wa.me/51999999999?text=Hola%20Pollo%20Dorado,%20quiero%20pedir...).",
+    "6. ADMIN: Build a secure Admin Login (JWT). Admin Dashboard should allow editing the Menu (CRUD) and Hero details.",
+    "7. IMAGE HANDLING: For the Menu CRUD, allow Admin to paste Image URLs. Use the provided assets as default data.",
+    "8. ANIMATION: Use Framer Motion for simple entrance animations (FadeIn, SlideUp) on menu cards.",
+    "9. RESPONSIVE: Ensure the grid columns switch from 1 (mobile) to 2 (tablet) to 3/4 (desktop).",
+    "10. DATA-TESTID: Add data-testid to all interactive elements (buttons, inputs, cards) for testing."
+  ],
+  "UNIVERSAL_GUIDELINES": {
+    "do_not": [
+      "Do not use dark mode by default.",
+      "Do not use generic 'Lorem Ipsum'. Use real food names (Pollo a la Brasa, Papas Nativas, Chicha Morada).",
+      "Do not make buttons too small on mobile (min height 48px)."
+    ],
+    "must_do": [
+      "Use warm, appetite-inducing colors.",
+      "Ensure high contrast for text reading.",
+      "Make the food look expensive but the price look affordable."
+    ]
+  }
+}
