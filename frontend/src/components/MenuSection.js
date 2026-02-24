@@ -1,14 +1,14 @@
 import { useState, useEffect } from "react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Utensils, Drumstick, Salad, GlassWater } from "lucide-react";
+import { Flame, Users, UtensilsCrossed, Coffee } from "lucide-react";
 import ProductCard from "@/components/ProductCard";
 import { api } from "@/lib/api";
 
 const CATEGORIES = [
-  { value: "pollos", label: "Pollos", icon: Drumstick },
-  { value: "combos", label: "Combos", icon: Utensils },
-  { value: "piqueos", label: "Piqueos", icon: Salad },
-  { value: "bebidas", label: "Bebidas", icon: GlassWater },
+  { value: "pollos", label: "Pollos", icon: Flame },
+  { value: "combos", label: "Combos", icon: Users },
+  { value: "piqueos", label: "Piqueos", icon: UtensilsCrossed },
+  { value: "bebidas", label: "Bebidas", icon: Coffee },
 ];
 
 export default function MenuSection({ whatsappNumber }) {
